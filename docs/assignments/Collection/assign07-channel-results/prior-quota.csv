@@ -1,0 +1,4 @@
+bucket,quota_used,quota_limit,quota_remaining,reset_time,requests_last_minute
+data,283,10000,9717,2026-12-07T08:00:00Z,0
+search,20,100,80,2026-12-07T08:00:00Z,0
+video_uploads,0,100,100,2026-12-07T08:00:00Z,0

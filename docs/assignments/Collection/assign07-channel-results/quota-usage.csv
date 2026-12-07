@@ -1,0 +1,7 @@
+session_point,bucket,quota_used,quota_limit,quota_remaining,reset_time,requests_last_minute
+start,data,0,10000,10000,2026-12-07T08:00:00Z,0
+start,search,0,100,100,2026-12-07T08:00:00Z,0
+start,video_uploads,0,100,100,2026-12-07T08:00:00Z,0
+end,data,0,10000,10000,2026-12-07T08:00:00Z,0
+end,search,0,100,100,2026-12-07T08:00:00Z,0
+end,video_uploads,0,100,100,2026-12-07T08:00:00Z,0

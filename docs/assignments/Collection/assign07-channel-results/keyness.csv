@@ -1,0 +1,51 @@
+contrast,feature,chi2,n_target,n_reference
+NBC News vs other channels,schumer,325.5317003095517,94,2
+NBC News vs other channels,jeffries,196.65044253260456,58,2
+NBC News vs other channels,leadership,107.45970141265526,33,2
+NBC News vs other channels,hakeem,79.05063680002787,25,2
+NBC News vs other channels,chuck,70.52472655917319,21,0
+NBC News vs other channels,aipac,60.5065868238517,21,3
+NBC News vs other channels,jefferies,59.81364149542842,18,0
+NBC News vs other channels,markey,52.676206622312755,16,0
+NBC News vs other channels,speaker,52.676206622312755,16,0
+NBC News vs other channels,step,49.84889840960053,19,3
+CNN vs other channels,data,90.51189121646973,134,1
+CNN vs other channels,centers,53.13877992984736,84,2
+CNN vs other channels,ai,40.40744918288979,62,1
+CNN vs other channels,republican_president,29.31157939444655,46,1
+CNN vs other channels,center,26.36264952686934,38,0
+CNN vs other channels,they,24.849939921926325,272,108
+CNN vs other channels,companies,21.502706510364106,31,0
+CNN vs other channels,maga,18.779856969017594,57,10
+CNN vs other channels,cnn,18.032332777531398,26,0
+CNN vs other channels,use,17.974466655770094,33,2
+ITV News vs other channels,bad,101.77160872108372,38,13
+ITV News vs other channels,trump,73.03113954758302,127,215
+ITV News vs other channels,mid,37.39070530634078,10,0
+ITV News vs other channels,uk,36.12565489037891,12,2
+ITV News vs other channels,the,27.445002802004872,479,1559
+ITV News vs other channels,will,27.150754938045626,92,206
+ITV News vs other channels,red,24.089246883797845,17,15
+ITV News vs other channels,midterms,23.458286222290372,12,6
+ITV News vs other channels,terms,20.506167453455014,6,0
+ITV News vs other channels,vote,19.41731638089806,31,50
+Before vs after,data,106.59109444379803,134,1
+Before vs after,centers,63.03651370821704,84,2
+Before vs after,ai,37.83363690902783,59,4
+Before vs after,republican_president,34.73849906646493,46,1
+Before vs after,center,30.94605305776292,38,0
+Before vs after,last,29.52166123671887,78,16
+Before vs after,republican,26.01603055433465,64,12
+Before vs after,companies,21.741697966556323,30,1
+Before vs after,water,16.077405489434437,23,1
+Before vs after,will,13.721132819886858,196,102
+After vs before,schumer,118.26788084014811,96,0
+After vs before,jeffries,73.85258883782335,60,0
+After vs before,leadership,34.59294945948907,33,2
+After vs before,hakeem,33.20696477143946,27,0
+After vs before,chuck,25.823867064547628,21,0
+After vs before,jefferies,22.133126894279616,18,0
+After vs before,we,20.850478444136396,164,117
+After vs before,dems,19.73236560142115,35,10
+After vs before,speaker,19.672932879533633,16,0
+After vs before,thank,18.92095442414072,31,8

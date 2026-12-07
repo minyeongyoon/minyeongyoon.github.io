@@ -1,0 +1,5 @@
+period,ranking,api_estimate,returned,duplicates,unique_videos
+after,relevance,1000000,100,3,97
+after,viewCount,1000000,100,0,100
+before,relevance,1000000,100,7,93
+before,viewCount,1000000,100,0,100

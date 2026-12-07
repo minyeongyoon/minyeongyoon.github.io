@@ -1,0 +1,19 @@
+channel_title,period,dictionary,n,percent
+CNN,after,negative,174,38.92617449664429
+CNN,after,neither,149,33.333333333333336
+CNN,after,positive,124,27.74049217002237
+CNN,before,negative,171,37.74834437086093
+CNN,before,neither,150,33.11258278145695
+CNN,before,positive,132,29.13907284768212
+ITV News,after,negative,30,30.927835051546392
+ITV News,after,neither,44,45.36082474226804
+ITV News,after,positive,23,23.711340206185568
+ITV News,before,negative,127,42.333333333333336
+ITV News,before,neither,96,32
+ITV News,before,positive,77,25.666666666666668
+NBC News,after,negative,76,26.027397260273972
+NBC News,after,neither,131,44.863013698630134
+NBC News,after,positive,85,29.10958904109589
+NBC News,before,negative,28,23.931623931623932
+NBC News,before,neither,59,50.427350427350426
+NBC News,before,positive,30,25.641025641025642

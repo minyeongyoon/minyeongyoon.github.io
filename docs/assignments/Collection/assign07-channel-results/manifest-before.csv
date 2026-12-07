@@ -1,0 +1,2 @@
+period,term,start_utc,end_utc,rankings,per_search,channels,title_regex,selection,max_comments,comment_order,first_comment_request,last_comment_request,delete_by,tuber_version
+before,US midterm election,2026-09-01T00:00:00Z,2026-10-28T00:00:00Z,relevance; viewCount,100,"NBC News, CNN, ITV News",midterm|election|senate|house race|ballot,"first two retained titles judged relevant per channel and period, ordered by date then ID",300,API default (time); included replies follow parent,2026-12-07T04:54:13Z,2026-12-07T04:54:35Z,2027-01-06,3.0.0

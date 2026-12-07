@@ -1,0 +1,9 @@
+label,dictionary,n
+negative,negative,8
+negative,neither,12
+negative,positive,10
+neither,negative,2
+neither,neither,5
+neither,positive,1
+positive,negative,1
+positive,positive,1

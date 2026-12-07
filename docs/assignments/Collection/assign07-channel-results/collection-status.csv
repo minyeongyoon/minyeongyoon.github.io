@@ -1,0 +1,13 @@
+channel_title,status,n
+CNN,disabled,0
+CNN,error,0
+CNN,none,0
+CNN,ok,4
+ITV News,disabled,0
+ITV News,error,0
+ITV News,none,1
+ITV News,ok,3
+NBC News,disabled,0
+NBC News,error,0
+NBC News,none,0
+NBC News,ok,4

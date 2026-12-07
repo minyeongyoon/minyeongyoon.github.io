@@ -1,0 +1,29 @@
+period,ranking,channel_title,n
+after,relevance,CNN,12
+after,relevance,DW News,4
+after,relevance,FRANCE 24 English,4
+after,relevance,The Daily Show,4
+after,relevance,ABC News,3
+after,relevance,Grilled on the Hill,3
+after,relevance,India Today Global,3
+after,viewCount,CNN,26
+after,viewCount,NDTV India,4
+after,viewCount,The Daily Show,4
+after,viewCount,BBC News,3
+after,viewCount,ITV News,3
+after,viewCount,MS NOW,3
+after,viewCount,NBC News,3
+before,relevance,CNN,12
+before,relevance,Al Jazeera English,6
+before,relevance,FRANCE 24 English,6
+before,relevance,Election Predictions Official,5
+before,relevance,DW News,3
+before,relevance,India Global Review,3
+before,relevance,Let's Talk Elections,3
+before,viewCount,CNN,26
+before,viewCount,NBC News,8
+before,viewCount,Al Jazeera English,6
+before,viewCount,CNN-News18,5
+before,viewCount,India Global Review,3
+before,viewCount,MS NOW,3
+before,viewCount,TLDR News Global,3
