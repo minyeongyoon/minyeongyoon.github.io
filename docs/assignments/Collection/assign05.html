@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -77,7 +77,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-9a582cb0f0af47620c0618dc1c3baeb9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -234,8 +234,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../assignments/Collection/assign06.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../../assignments/Collection/assign06.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Assignment 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../assignments/Collection/assign07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assignment 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../assignments/Collection/assign08.qmd" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assignment 8</span></a>
   </div>
 </li>
       </ul>
@@ -275,7 +287,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../assignments/Visualization/assign05.qmd" class="sidebar-item-text sidebar-link">
+  <a href="../../assignments/Visualization/assign05.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Assignment 5</span></a>
   </div>
 </li>
@@ -289,6 +301,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <div class="sidebar-item-container"> 
   <a href="../../assignments/Visualization/assign07.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Assignment 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../assignments/Visualization/assign08.qmd" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assignment 8</span></a>
   </div>
 </li>
       </ul>
@@ -339,63 +357,48 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="code" class="level2">
 <h2 class="anchored" data-anchor-id="code">Code</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(httr2) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(httr2) </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'httr2' was built under R version 4.4.3</code></pre>
-</div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'tidyverse' was built under R version 4.4.3</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'ggplot2' was built under R version 4.4.3</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'purrr' was built under R version 4.4.3</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'dplyr' was built under R version 4.4.3</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'lubridate' was built under R version 4.4.3</code></pre>
+<pre><code>Warning: package 'tidyverse' was built under R version 4.6.2</code></pre>
 </div>
 <div class="cell-output cell-output-stderr">
 <pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
-✔ dplyr     1.2.1     ✔ readr     2.1.5
-✔ forcats   1.0.0     ✔ stringr   1.5.1
-✔ ggplot2   4.0.3     ✔ tibble    3.2.1
-✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
 ✔ purrr     1.2.2     
 ── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
 ✖ dplyr::filter() masks stats::filter()
 ✖ dplyr::lag()    masks stats::lag()
 ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>api_key <span class="ot">&lt;-</span> <span class="fu">Sys.getenv</span>(<span class="st">"GOVINFO_API_KEY"</span>)</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>body <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">query =</span> <span class="st">'collection:(CHRG) AND "Committee on Foreign Relations"'</span>, <span class="at">pageSize =</span> <span class="dv">100</span>, <span class="at">offsetMark =</span> <span class="st">"*"</span>, <span class="at">sorts =</span> <span class="fu">list</span>(<span class="fu">list</span>(<span class="at">field =</span> <span class="st">"publishdate"</span>, <span class="at">sortOrder =</span> <span class="st">"DESC"</span>)))</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>found <span class="ot">&lt;-</span> <span class="fu">request</span>(<span class="st">"https://api.govinfo.gov/search"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="fu">req_url_query</span>(<span class="at">api_key =</span> <span class="fu">Sys.getenv</span>(<span class="st">"GOVINFO_API_KEY"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="fu">req_body_json</span>(body) <span class="sc">|&gt;</span></span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="fu">req_perform</span>() <span class="sc">|&gt;</span></span>
-<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="fu">resp_body_json</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>api_key <span class="ot">&lt;-</span> <span class="fu">Sys.getenv</span>(<span class="st">"GOVINFO_API_KEY"</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>body <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">query =</span> <span class="st">'collection:(CHRG) AND "Committee on Foreign Relations"'</span>, <span class="at">pageSize =</span> <span class="dv">100</span>, <span class="at">offsetMark =</span> <span class="st">"*"</span>, <span class="at">sorts =</span> <span class="fu">list</span>(<span class="fu">list</span>(<span class="at">field =</span> <span class="st">"publishdate"</span>, <span class="at">sortOrder =</span> <span class="st">"DESC"</span>)))</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>found <span class="ot">&lt;-</span> <span class="fu">request</span>(<span class="st">"https://api.govinfo.gov/search"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="fu">req_url_query</span>(<span class="at">api_key =</span> <span class="fu">Sys.getenv</span>(<span class="st">"GOVINFO_API_KEY"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="fu">req_body_json</span>(body) <span class="sc">|&gt;</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="fu">req_perform</span>() <span class="sc">|&gt;</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="fu">resp_body_json</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>data_1to10 <span class="ot">&lt;-</span> found<span class="sc">$</span>results[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>data_1to10[[<span class="dv">1</span>]]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>data_1to10 <span class="ot">&lt;-</span> found<span class="sc">$</span>results[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>data_1to10[[<span class="dv">1</span>]]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>$title
-[1] "Arms Control and Transforming International Security Functions at the State Department"
+[1] "Sabotage in the Baltic Sea, Implications for European Security, and Lessons for the Indo-Pacific"
 
 $packageId
-[1] "CHRG-119shrg63909"
+[1] "CHRG-119shrg64579"
 
 $granuleId
-[1] "CHRG-119shrg63909"
+[1] "CHRG-119shrg64579"
 
 $lastModified
-[1] "2026-08-20T14:06:08Z"
+[1] "2026-12-02T00:10:03Z"
 
 $governmentAuthor
 $governmentAuthor[[1]]
@@ -406,94 +409,94 @@ $governmentAuthor[[2]]
 
 
 $dateIssued
-[1] "2026-03-24"
+[1] "2026-04-30"
 
 $collectionCode
 [1] "CHRG"
 
 $dateIngested
-[1] "2026-07-06"
+[1] "2026-11-13"
 
 $download
 $download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/premis"
 
 $download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/htm"
 
 $download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/zip"
 
 $download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/mods"
 
 $download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/pdf"
 
 
 $relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg63909"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg64579"
 
 $resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/summary"</code></pre>
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/summary"</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>package_ids <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId)</span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>titles <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>title)</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>date <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>dateIssued)</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">package_id =</span> package_ids, <span class="at">date =</span> date, <span class="at">title =</span> titles)</span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>data </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>package_ids <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>titles <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>title)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>date <span class="ot">&lt;-</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>dateIssued)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">package_id =</span> package_ids, <span class="at">date =</span> date, <span class="at">title =</span> titles)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>data </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>          package_id       date
-1  CHRG-119shrg63909 2026-03-24
-2  CHRG-119shrg63707 2026-02-04
-3  CHRG-119shrg64059 2026-02-03
-4  CHRG-119shrg61565 2025-06-18
-5  CHRG-119shrg60820 2025-05-13
-6  CHRG-119shrg60819 2025-03-26
-7  CHRG-119shrg60060 2025-03-26
-8  CHRG-119shrg60032 2025-03-05
-9  CHRG-119shrg61202 2025-02-26
-10 CHRG-119shrg59893 2025-02-13
-                                                                                           title
-1         Arms Control and Transforming International Security Functions at the State Department
-2                                                          A Pathway to European Energy Security
-3                             Countering Terrorism in North Africa: Opportunities and Challenges
-4                          NATO Summit 2025: An Assessment of Transatlantic Security Cooperation
-5                                  East Africa &amp; the Horn: At a Turning Point or Breaking Point?
-6  Shared Threats: Indo Pacific Alliances and Burden Sharing in Today's Geopolitical Environment
-7           PRC Influence and the Status of Taiwan's Diplomatic Allies in the Western Hemisphere
-8                                         Advancing American Interests in the Western Hemisphere
-9                             Interdicting Illicit Drug Trafficking: A View from the Front Lines
-10                                                          After Assad: Navigating Syria Policy</code></pre>
+1  CHRG-119shrg64579 2026-04-30
+2  CHRG-119shrg63909 2026-03-24
+3  CHRG-119shrg63707 2026-02-04
+4  CHRG-119shrg64059 2026-02-03
+5  CHRG-119shrg63168 2025-12-10
+6  CHRG-119shrg62398 2025-10-07
+7  CHRG-119shrg62961 2025-09-30
+8  CHRG-119shrg61656 2025-07-22
+9  CHRG-119shrg61565 2025-06-18
+10 CHRG-119shrg60820 2025-05-13
+                                                                                                                  title
+1                      Sabotage in the Baltic Sea, Implications for European Security, and Lessons for the Indo-Pacific
+2                                Arms Control and Transforming International Security Functions at the State Department
+3                                                                                 A Pathway to European Energy Security
+4                                                    Countering Terrorism in North Africa: Opportunities and Challenges
+5                Maritime Security in Africa: Assessing Threats to Commercial Diplomacy and National Security Interests
+6  Combating the People's Republic of China's Illegal, Coercive, Aggressive, and Deceptive Behavior in the Indo-Pacific
+7                                                                                 The Future of U.S. Black Sea Strategy
+8                   The Status of Democracy and Human Rights in Hong Kong, Five Years After the PRC's Judicial Takeover
+9                                                 NATO Summit 2025: An Assessment of Transatlantic Security Cooperation
+10                                                        East Africa &amp; the Horn: At a Turning Point or Breaking Point?</code></pre>
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dir.create</span>(<span class="st">"govinfo_downloads"</span>, <span class="at">showWarnings =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>) {</span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  pdf_url <span class="ot">&lt;-</span> data_1to10[[i]]<span class="sc">$</span>download<span class="sc">$</span>pdfLink</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  package_id <span class="ot">&lt;-</span> data_1to10[[i]]<span class="sc">$</span>packageId</span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">request</span>(pdf_url) <span class="sc">|&gt;</span></span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">req_url_query</span>(<span class="at">api_key =</span> api_key) <span class="sc">|&gt;</span></span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">req_perform</span>(<span class="at">path =</span> <span class="fu">paste0</span>(<span class="st">"govinfo_downloads/"</span>, package_id, <span class="st">".pdf"</span>))}</span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>data_1to10</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dir.create</span>(<span class="st">"govinfo_downloads"</span>, <span class="at">showWarnings =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>) {</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  pdf_url <span class="ot">&lt;-</span> data_1to10[[i]]<span class="sc">$</span>download<span class="sc">$</span>pdfLink</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  package_id <span class="ot">&lt;-</span> data_1to10[[i]]<span class="sc">$</span>packageId</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">request</span>(pdf_url) <span class="sc">|&gt;</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">req_url_query</span>(<span class="at">api_key =</span> api_key) <span class="sc">|&gt;</span></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">req_perform</span>(<span class="at">path =</span> <span class="fu">paste0</span>(<span class="st">"govinfo_downloads/"</span>, package_id, <span class="st">".pdf"</span>))}</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>data_1to10</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[[1]]
 [[1]]$title
-[1] "Arms Control and Transforming International Security Functions at the State Department"
+[1] "Sabotage in the Baltic Sea, Implications for European Security, and Lessons for the Indo-Pacific"
 
 [[1]]$packageId
-[1] "CHRG-119shrg63909"
+[1] "CHRG-119shrg64579"
 
 [[1]]$granuleId
-[1] "CHRG-119shrg63909"
+[1] "CHRG-119shrg64579"
 
 [[1]]$lastModified
-[1] "2026-08-20T14:06:08Z"
+[1] "2026-12-02T00:10:03Z"
 
 [[1]]$governmentAuthor
 [[1]]$governmentAuthor[[1]]
@@ -504,50 +507,50 @@ $resultLink
 
 
 [[1]]$dateIssued
-[1] "2026-03-24"
+[1] "2026-04-30"
 
 [[1]]$collectionCode
 [1] "CHRG"
 
 [[1]]$dateIngested
-[1] "2026-07-06"
+[1] "2026-11-13"
 
 [[1]]$download
 [[1]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/premis"
 
 [[1]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/htm"
 
 [[1]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/zip"
 
 [[1]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/mods"
 
 [[1]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/pdf"
 
 
 [[1]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg63909"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg64579"
 
 [[1]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64579/granules/CHRG-119shrg64579/summary"
 
 
 [[2]]
 [[2]]$title
-[1] "A Pathway to European Energy Security"
+[1] "Arms Control and Transforming International Security Functions at the State Department"
 
 [[2]]$packageId
-[1] "CHRG-119shrg63707"
+[1] "CHRG-119shrg63909"
 
 [[2]]$granuleId
-[1] "CHRG-119shrg63707"
+[1] "CHRG-119shrg63909"
 
 [[2]]$lastModified
-[1] "2026-07-23T14:28:26Z"
+[1] "2026-12-02T00:02:27Z"
 
 [[2]]$governmentAuthor
 [[2]]$governmentAuthor[[1]]
@@ -558,50 +561,50 @@ $resultLink
 
 
 [[2]]$dateIssued
-[1] "2026-02-04"
+[1] "2026-03-24"
 
 [[2]]$collectionCode
 [1] "CHRG"
 
 [[2]]$dateIngested
-[1] "2026-06-10"
+[1] "2026-07-06"
 
 [[2]]$download
 [[2]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/premis"
 
 [[2]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/htm"
 
 [[2]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/zip"
 
 [[2]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/mods"
 
 [[2]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/pdf"
 
 
 [[2]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg63707"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg63909"
 
 [[2]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63909/granules/CHRG-119shrg63909/summary"
 
 
 [[3]]
 [[3]]$title
-[1] "Countering Terrorism in North Africa: Opportunities and Challenges"
+[1] "A Pathway to European Energy Security"
 
 [[3]]$packageId
-[1] "CHRG-119shrg64059"
+[1] "CHRG-119shrg63707"
 
 [[3]]$granuleId
-[1] "CHRG-119shrg64059"
+[1] "CHRG-119shrg63707"
 
 [[3]]$lastModified
-[1] "2026-09-24T15:18:42Z"
+[1] "2026-12-01T23:56:01Z"
 
 [[3]]$governmentAuthor
 [[3]]$governmentAuthor[[1]]
@@ -612,50 +615,50 @@ $resultLink
 
 
 [[3]]$dateIssued
-[1] "2026-02-03"
+[1] "2026-02-04"
 
 [[3]]$collectionCode
 [1] "CHRG"
 
 [[3]]$dateIngested
-[1] "2026-08-10"
+[1] "2026-06-10"
 
 [[3]]$download
 [[3]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/premis"
 
 [[3]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/htm"
 
 [[3]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/zip"
 
 [[3]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/mods"
 
 [[3]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/pdf"
 
 
 [[3]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg64059"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg63707"
 
 [[3]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63707/granules/CHRG-119shrg63707/summary"
 
 
 [[4]]
 [[4]]$title
-[1] "NATO Summit 2025: An Assessment of Transatlantic Security Cooperation"
+[1] "Countering Terrorism in North Africa: Opportunities and Challenges"
 
 [[4]]$packageId
-[1] "CHRG-119shrg61565"
+[1] "CHRG-119shrg64059"
 
 [[4]]$granuleId
-[1] "CHRG-119shrg61565"
+[1] "CHRG-119shrg64059"
 
 [[4]]$lastModified
-[1] "2026-02-03T18:04:33Z"
+[1] "2026-12-01T23:51:43Z"
 
 [[4]]$governmentAuthor
 [[4]]$governmentAuthor[[1]]
@@ -666,50 +669,50 @@ $resultLink
 
 
 [[4]]$dateIssued
-[1] "2025-06-18"
+[1] "2026-02-03"
 
 [[4]]$collectionCode
 [1] "CHRG"
 
 [[4]]$dateIngested
-[1] "2025-09-25"
+[1] "2026-08-10"
 
 [[4]]$download
 [[4]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/premis"
 
 [[4]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/htm"
 
 [[4]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/zip"
 
 [[4]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/mods"
 
 [[4]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/pdf"
 
 
 [[4]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg61565"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg64059"
 
 [[4]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg64059/granules/CHRG-119shrg64059/summary"
 
 
 [[5]]
 [[5]]$title
-[1] "East Africa &amp; the Horn: At a Turning Point or Breaking Point?"
+[1] "Maritime Security in Africa: Assessing Threats to Commercial Diplomacy and National Security Interests"
 
 [[5]]$packageId
-[1] "CHRG-119shrg60820"
+[1] "CHRG-119shrg63168"
 
 [[5]]$granuleId
-[1] "CHRG-119shrg60820"
+[1] "CHRG-119shrg63168"
 
 [[5]]$lastModified
-[1] "2026-06-10T20:31:37Z"
+[1] "2026-12-01T23:24:03Z"
 
 [[5]]$governmentAuthor
 [[5]]$governmentAuthor[[1]]
@@ -720,50 +723,50 @@ $resultLink
 
 
 [[5]]$dateIssued
-[1] "2025-05-13"
+[1] "2025-12-10"
 
 [[5]]$collectionCode
 [1] "CHRG"
 
 [[5]]$dateIngested
-[1] "2025-12-24"
+[1] "2026-04-22"
 
 [[5]]$download
 [[5]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/premis"
 
 [[5]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/granules/CHRG-119shrg63168/htm"
 
 [[5]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/zip"
 
 [[5]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/granules/CHRG-119shrg63168/mods"
 
 [[5]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/granules/CHRG-119shrg63168/pdf"
 
 
 [[5]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg60820"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg63168"
 
 [[5]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg63168/granules/CHRG-119shrg63168/summary"
 
 
 [[6]]
 [[6]]$title
-[1] "Shared Threats: Indo Pacific Alliances and Burden Sharing in Today's Geopolitical Environment"
+[1] "Combating the People's Republic of China's Illegal, Coercive, Aggressive, and Deceptive Behavior in the Indo-Pacific"
 
 [[6]]$packageId
-[1] "CHRG-119shrg60819"
+[1] "CHRG-119shrg62398"
 
 [[6]]$granuleId
-[1] "CHRG-119shrg60819"
+[1] "CHRG-119shrg62398"
 
 [[6]]$lastModified
-[1] "2025-12-22T21:35:04Z"
+[1] "2026-12-01T23:14:12Z"
 
 [[6]]$governmentAuthor
 [[6]]$governmentAuthor[[1]]
@@ -774,50 +777,50 @@ $resultLink
 
 
 [[6]]$dateIssued
-[1] "2025-03-26"
+[1] "2025-10-07"
 
 [[6]]$collectionCode
 [1] "CHRG"
 
 [[6]]$dateIngested
-[1] "2025-12-22"
+[1] "2026-01-23"
 
 [[6]]$download
 [[6]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/premis"
 
 [[6]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/granules/CHRG-119shrg60819/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/granules/CHRG-119shrg62398/htm"
 
 [[6]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/zip"
 
 [[6]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/granules/CHRG-119shrg60819/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/granules/CHRG-119shrg62398/mods"
 
 [[6]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/granules/CHRG-119shrg60819/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/granules/CHRG-119shrg62398/pdf"
 
 
 [[6]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg60819"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg62398"
 
 [[6]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60819/granules/CHRG-119shrg60819/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62398/granules/CHRG-119shrg62398/summary"
 
 
 [[7]]
 [[7]]$title
-[1] "PRC Influence and the Status of Taiwan's Diplomatic Allies in the Western Hemisphere"
+[1] "The Future of U.S. Black Sea Strategy"
 
 [[7]]$packageId
-[1] "CHRG-119shrg60060"
+[1] "CHRG-119shrg62961"
 
 [[7]]$granuleId
-[1] "CHRG-119shrg60060"
+[1] "CHRG-119shrg62961"
 
 [[7]]$lastModified
-[1] "2025-12-24T08:32:51Z"
+[1] "2026-12-01T23:36:41Z"
 
 [[7]]$governmentAuthor
 [[7]]$governmentAuthor[[1]]
@@ -828,50 +831,50 @@ $resultLink
 
 
 [[7]]$dateIssued
-[1] "2025-03-26"
+[1] "2025-09-30"
 
 [[7]]$collectionCode
 [1] "CHRG"
 
 [[7]]$dateIngested
-[1] "2025-12-24"
+[1] "2026-03-20"
 
 [[7]]$download
 [[7]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/premis"
 
 [[7]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/granules/CHRG-119shrg60060/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/granules/CHRG-119shrg62961/htm"
 
 [[7]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/zip"
 
 [[7]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/granules/CHRG-119shrg60060/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/granules/CHRG-119shrg62961/mods"
 
 [[7]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/granules/CHRG-119shrg60060/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/granules/CHRG-119shrg62961/pdf"
 
 
 [[7]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg60060"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg62961"
 
 [[7]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60060/granules/CHRG-119shrg60060/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg62961/granules/CHRG-119shrg62961/summary"
 
 
 [[8]]
 [[8]]$title
-[1] "Advancing American Interests in the Western Hemisphere"
+[1] "The Status of Democracy and Human Rights in Hong Kong, Five Years After the PRC's Judicial Takeover"
 
 [[8]]$packageId
-[1] "CHRG-119shrg60032"
+[1] "CHRG-119shrg61656"
 
 [[8]]$granuleId
-[1] "CHRG-119shrg60032"
+[1] "CHRG-119shrg61656"
 
 [[8]]$lastModified
-[1] "2025-07-15T16:47:27Z"
+[1] "2026-12-01T23:50:08Z"
 
 [[8]]$governmentAuthor
 [[8]]$governmentAuthor[[1]]
@@ -882,50 +885,50 @@ $resultLink
 
 
 [[8]]$dateIssued
-[1] "2025-03-05"
+[1] "2025-07-22"
 
 [[8]]$collectionCode
 [1] "CHRG"
 
 [[8]]$dateIngested
-[1] "2025-07-15"
+[1] "2025-12-02"
 
 [[8]]$download
 [[8]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/premis"
 
 [[8]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/granules/CHRG-119shrg60032/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/granules/CHRG-119shrg61656/htm"
 
 [[8]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/zip"
 
 [[8]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/granules/CHRG-119shrg60032/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/granules/CHRG-119shrg61656/mods"
 
 [[8]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/granules/CHRG-119shrg60032/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/granules/CHRG-119shrg61656/pdf"
 
 
 [[8]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg60032"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg61656"
 
 [[8]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg60032/granules/CHRG-119shrg60032/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61656/granules/CHRG-119shrg61656/summary"
 
 
 [[9]]
 [[9]]$title
-[1] "Interdicting Illicit Drug Trafficking: A View from the Front Lines"
+[1] "NATO Summit 2025: An Assessment of Transatlantic Security Cooperation"
 
 [[9]]$packageId
-[1] "CHRG-119shrg61202"
+[1] "CHRG-119shrg61565"
 
 [[9]]$granuleId
-[1] "CHRG-119shrg61202"
+[1] "CHRG-119shrg61565"
 
 [[9]]$lastModified
-[1] "2026-02-03T16:48:54Z"
+[1] "2026-12-01T23:29:45Z"
 
 [[9]]$governmentAuthor
 [[9]]$governmentAuthor[[1]]
@@ -936,50 +939,50 @@ $resultLink
 
 
 [[9]]$dateIssued
-[1] "2025-02-26"
+[1] "2025-06-18"
 
 [[9]]$collectionCode
 [1] "CHRG"
 
 [[9]]$dateIngested
-[1] "2025-07-29"
+[1] "2025-09-25"
 
 [[9]]$download
 [[9]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/premis"
 
 [[9]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/granules/CHRG-119shrg61202/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/htm"
 
 [[9]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/zip"
 
 [[9]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/granules/CHRG-119shrg61202/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/mods"
 
 [[9]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/granules/CHRG-119shrg61202/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/pdf"
 
 
 [[9]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg61202"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg61565"
 
 [[9]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg61202/granules/CHRG-119shrg61202/summary"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg61565/granules/CHRG-119shrg61565/summary"
 
 
 [[10]]
 [[10]]$title
-[1] "After Assad: Navigating Syria Policy"
+[1] "East Africa &amp; the Horn: At a Turning Point or Breaking Point?"
 
 [[10]]$packageId
-[1] "CHRG-119shrg59893"
+[1] "CHRG-119shrg60820"
 
 [[10]]$granuleId
-[1] "CHRG-119shrg59893"
+[1] "CHRG-119shrg60820"
 
 [[10]]$lastModified
-[1] "2025-10-08T18:48:06Z"
+[1] "2026-12-02T00:00:09Z"
 
 [[10]]$governmentAuthor
 [[10]]$governmentAuthor[[1]]
@@ -990,110 +993,113 @@ $resultLink
 
 
 [[10]]$dateIssued
-[1] "2025-02-13"
+[1] "2025-05-13"
 
 [[10]]$collectionCode
 [1] "CHRG"
 
 [[10]]$dateIngested
-[1] "2025-04-28"
+[1] "2025-12-24"
 
 [[10]]$download
 [[10]]$download$premisLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/premis"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/premis"
 
 [[10]]$download$txtLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/granules/CHRG-119shrg59893/htm"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/htm"
 
 [[10]]$download$zipLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/zip"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/zip"
 
 [[10]]$download$modsLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/granules/CHRG-119shrg59893/mods"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/mods"
 
 [[10]]$download$pdfLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/granules/CHRG-119shrg59893/pdf"
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/pdf"
 
 
 [[10]]$relatedLink
-[1] "https://api.govinfo.gov/related/CHRG-119shrg59893"
+[1] "https://api.govinfo.gov/related/CHRG-119shrg60820"
 
 [[10]]$resultLink
-[1] "https://api.govinfo.gov/packages/CHRG-119shrg59893/granules/CHRG-119shrg59893/summary"</code></pre>
+[1] "https://api.govinfo.gov/packages/CHRG-119shrg60820/granules/CHRG-119shrg60820/summary"</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">list.files</span>(<span class="st">"govinfo_downloads"</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">list.files</span>(<span class="st">"govinfo_downloads"</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code> [1] "CHRG-119shrg59893.pdf" "CHRG-119shrg60032.pdf" "CHRG-119shrg60060.pdf"
  [4] "CHRG-119shrg60819.pdf" "CHRG-119shrg60820.pdf" "CHRG-119shrg61202.pdf"
- [7] "CHRG-119shrg61565.pdf" "CHRG-119shrg63707.pdf" "CHRG-119shrg63909.pdf"
-[10] "CHRG-119shrg64059.pdf"</code></pre>
+ [7] "CHRG-119shrg61565.pdf" "CHRG-119shrg61656.pdf" "CHRG-119shrg62398.pdf"
+[10] "CHRG-119shrg62961.pdf" "CHRG-119shrg63168.pdf" "CHRG-119shrg63707.pdf"
+[13] "CHRG-119shrg63909.pdf" "CHRG-119shrg64059.pdf" "CHRG-119shrg64579.pdf"</code></pre>
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>download_log <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">package_id =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId),</span>
-<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>dateIssued),</span>
-<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">title =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>title),</span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">file =</span> <span class="fu">paste0</span>(<span class="st">"govinfo_downloads/"</span>, <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId), <span class="st">".pdf"</span>))</span>
-<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>download_log</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>download_log <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">package_id =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId),</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>dateIssued),</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">title =</span> <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>title),</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">file =</span> <span class="fu">paste0</span>(<span class="st">"govinfo_downloads/"</span>, <span class="fu">sapply</span>(data_1to10, <span class="cf">function</span>(x) x<span class="sc">$</span>packageId), <span class="st">".pdf"</span>))</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>download_log</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>          package_id       date
-1  CHRG-119shrg63909 2026-03-24
-2  CHRG-119shrg63707 2026-02-04
-3  CHRG-119shrg64059 2026-02-03
-4  CHRG-119shrg61565 2025-06-18
-5  CHRG-119shrg60820 2025-05-13
-6  CHRG-119shrg60819 2025-03-26
-7  CHRG-119shrg60060 2025-03-26
-8  CHRG-119shrg60032 2025-03-05
-9  CHRG-119shrg61202 2025-02-26
-10 CHRG-119shrg59893 2025-02-13
-                                                                                           title
-1         Arms Control and Transforming International Security Functions at the State Department
-2                                                          A Pathway to European Energy Security
-3                             Countering Terrorism in North Africa: Opportunities and Challenges
-4                          NATO Summit 2025: An Assessment of Transatlantic Security Cooperation
-5                                  East Africa &amp; the Horn: At a Turning Point or Breaking Point?
-6  Shared Threats: Indo Pacific Alliances and Burden Sharing in Today's Geopolitical Environment
-7           PRC Influence and the Status of Taiwan's Diplomatic Allies in the Western Hemisphere
-8                                         Advancing American Interests in the Western Hemisphere
-9                             Interdicting Illicit Drug Trafficking: A View from the Front Lines
-10                                                          After Assad: Navigating Syria Policy
+1  CHRG-119shrg64579 2026-04-30
+2  CHRG-119shrg63909 2026-03-24
+3  CHRG-119shrg63707 2026-02-04
+4  CHRG-119shrg64059 2026-02-03
+5  CHRG-119shrg63168 2025-12-10
+6  CHRG-119shrg62398 2025-10-07
+7  CHRG-119shrg62961 2025-09-30
+8  CHRG-119shrg61656 2025-07-22
+9  CHRG-119shrg61565 2025-06-18
+10 CHRG-119shrg60820 2025-05-13
+                                                                                                                  title
+1                      Sabotage in the Baltic Sea, Implications for European Security, and Lessons for the Indo-Pacific
+2                                Arms Control and Transforming International Security Functions at the State Department
+3                                                                                 A Pathway to European Energy Security
+4                                                    Countering Terrorism in North Africa: Opportunities and Challenges
+5                Maritime Security in Africa: Assessing Threats to Commercial Diplomacy and National Security Interests
+6  Combating the People's Republic of China's Illegal, Coercive, Aggressive, and Deceptive Behavior in the Indo-Pacific
+7                                                                                 The Future of U.S. Black Sea Strategy
+8                   The Status of Democracy and Human Rights in Hong Kong, Five Years After the PRC's Judicial Takeover
+9                                                 NATO Summit 2025: An Assessment of Transatlantic Security Cooperation
+10                                                        East Africa &amp; the Horn: At a Turning Point or Breaking Point?
                                       file
-1  govinfo_downloads/CHRG-119shrg63909.pdf
-2  govinfo_downloads/CHRG-119shrg63707.pdf
-3  govinfo_downloads/CHRG-119shrg64059.pdf
-4  govinfo_downloads/CHRG-119shrg61565.pdf
-5  govinfo_downloads/CHRG-119shrg60820.pdf
-6  govinfo_downloads/CHRG-119shrg60819.pdf
-7  govinfo_downloads/CHRG-119shrg60060.pdf
-8  govinfo_downloads/CHRG-119shrg60032.pdf
-9  govinfo_downloads/CHRG-119shrg61202.pdf
-10 govinfo_downloads/CHRG-119shrg59893.pdf</code></pre>
+1  govinfo_downloads/CHRG-119shrg64579.pdf
+2  govinfo_downloads/CHRG-119shrg63909.pdf
+3  govinfo_downloads/CHRG-119shrg63707.pdf
+4  govinfo_downloads/CHRG-119shrg64059.pdf
+5  govinfo_downloads/CHRG-119shrg63168.pdf
+6  govinfo_downloads/CHRG-119shrg62398.pdf
+7  govinfo_downloads/CHRG-119shrg62961.pdf
+8  govinfo_downloads/CHRG-119shrg61656.pdf
+9  govinfo_downloads/CHRG-119shrg61565.pdf
+10 govinfo_downloads/CHRG-119shrg60820.pdf</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(download_log, <span class="st">"govinfo_download_log.csv"</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(download_log, <span class="st">"govinfo_download_log.csv"</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>manual <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"govinfo-search-results.csv"</span>)</span>
-<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(manual) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>manual <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"govinfo-search-results.csv"</span>)</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(manual) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code> [1] "index"       "collection"  "packageId"   "granuleId"   "title"      
  [6] "detailsLink" "pdfLink"     "pdfSize"     "htmlLink"    "htmlSize"   
 [11] "xmlLink"     "xmlSize"     "otherLink1"  "other1Size"  "otherLink2" 
 [16] "other2Size"  "teaser"      "historical"  "publishdate"</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>manual_10 <span class="ot">&lt;-</span> manual <span class="sc">|&gt;</span></span>
-<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(publishdate)) <span class="sc">|&gt;</span></span>
-<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">10</span>)</span>
-<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a><span class="fu">setdiff</span>(package_ids, manual_10<span class="sc">$</span>packageId)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>manual_10 <span class="ot">&lt;-</span> manual <span class="sc">|&gt;</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(publishdate)) <span class="sc">|&gt;</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">10</span>)</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="fu">setdiff</span>(package_ids, manual_10<span class="sc">$</span>packageId)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>character(0)</code></pre>
+<pre><code>[1] "CHRG-119shrg64579" "CHRG-119shrg63168" "CHRG-119shrg62398"
+[4] "CHRG-119shrg62961" "CHRG-119shrg61656"</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">setdiff</span>(manual_10<span class="sc">$</span>packageId, package_ids) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">setdiff</span>(manual_10<span class="sc">$</span>packageId, package_ids) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>character(0)</code></pre>
+<pre><code>[1] "CHRG-119shrg60819" "CHRG-119shrg60060" "CHRG-119shrg60032"
+[4] "CHRG-119shrg61202" "CHRG-119shrg59893"</code></pre>
 </div>
 </div>
 </section>
